@@ -23,6 +23,6 @@
 - Next it would prompt for a password which is `android`. Its official documentation can also be referred to for the password as it may change overtime. Here is the link to the official documentation `https://developers.google.com/android/guides/client-auth`.
 - Once you have modified the command and have pressed enter it would generate the `SHA-1 certificate fingerprint`. Copy it and paste it in the  `SHA-1 certificate fingerprint` textfield and press `Create`.
 - Once the **`clientID`** is generated go to the _**vs code**_ and look for `strings.xml` file and paste this `<string name = "server_client_id">Enter clientID here</string>`. Make sure to enter the **`clientID`** between the string tag.
-- Go back to `Google console` and click `Audience`. On the screen it should display `Add users` option which allow you to enter the gmail ID for the account that will be allowed access. Note that Nisum's gmail ID will not work here. For this project the gmail ID is the same as `User support email`.
+- Go back to `Google console` and click `Audience`. On the screen it should display `Add users` option which will allow you to enter the gmail ID for the account that will be allowed access. Note that Nisum's gmail ID will not work here. For this project the gmail ID is the same as `User support email`.
 - Rebuild the application by running `npx expo run:android` command.
 - This marks the last step that is required for google authentication.
