@@ -18,3 +18,11 @@
 - Keep the default `Name`.
 - Provide the `Package name` from `App.json` file.
 - In-order to provide `SHA-1 certificate fingerprint` it will have to be generated from the android app. Underneath the textfield there will be a command section which will allow to copy the _**command**_ which will be run in the _**vs code**_ terminal of the project which will produce the `SHA-1 certificate fingerprint`.
+- Stop the project if its running in the _**vs code**_. Once you have copied the **_command_** paste it in the _**vs code**_ terminal of the android project. 
+- Modify the command in order to setup the path to **_debug.keystore_**. In this case the edited/modified _`command`_ looks like this `keytool -keystore ./android/app/debug.keystore` -list -v. 
+- Next it would prompt for a password which is `android`. Its official documentation can also be referred to for the password as it may change overtime. Here is the link to the official documentation `https://developers.google.com/android/guides/client-auth`.
+- Once you have modified the command and have pressed enter it would generate the `SHA-1 certificate fingerprint`. Copy it and paste it in the  `SHA-1 certificate fingerprint` textfield and press `Create`.
+- Once the **`clientID`** is generated go to the _**vs code**_ and look for `strings.xml` file and paste this `<string name = "server_client_id">Enter clientID here</string>`. Make sure to enter the **`clientID`** between the string tag.
+- Go back to `Google console` and click `Audience`. On the screen it should display `Add users` option which allow you to enter the gmail ID for the account that will be allowed access. Note that Nisum's gmail ID will not work here. For this project the gmail ID is the same as `User support email`.
+- Rebuild the application by running `npx expo run:android` command.
+- This marks the last step that is required for google authentication.
