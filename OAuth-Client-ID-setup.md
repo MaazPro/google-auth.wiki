@@ -16,7 +16,7 @@
 - Once clicked it will display the `OAuth Client IDs` setup screen. 
 - From the dropdown list of the `Application type` and select **`Android`**.
 - Keep the default `Name`.
-- Provide the `Package` name from `App.json` file. It will be embedded in the `exp.android` object
+- Provide the `Package` name from `App.json` file. It will be embedded in the `expo.android` object
 - In-order to provide `SHA-1 certificate fingerprint` it will have to be generated from the android app. Underneath the textfield there will be a command section which will allow to copy the _**command**_ which will be run in the _**vs code**_ terminal of the project which will produce the `SHA-1 certificate fingerprint`.
 - Stop the project if its running in the _**vs code**_. Once you have copied the **_command_** paste it in the _**vs code**_ terminal of the android project. 
 - Modify the command in order to setup the path to **_debug.keystore_**. In this case the edited/modified _`command`_ looks like this `keytool -keystore ./android/app/debug.keystore -list -v`. 
