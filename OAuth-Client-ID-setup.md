@@ -5,21 +5,21 @@
 - Once you are redirected to the homepage select the project that you just created.
 - Click `APIs & Services`.
 - Click `OAuth consent screen`.
-- Go the `Audience` screen and select _**External**_ `User type`.
+- Go the `Audience` screen and select **_External_** `User type`.
 - Go to `Branding` page.
-- Provide `App name` in this case `**Expo Google Auth Test**`.
+- Provide `App name` in this case **`Expo Google Auth Test`**.
 - Provide `User support email`
 - Provide `Developer contact information` in this case it is the same email as `User support email` and the same email is granted access to in the Audience section which will be covered later in the steps sequence. 
 - Click `Save` or `Save and Continue` which ever option is available.
 - In the `Search bar` type _**Credentials**_ and select the one with the `APIs & Services`. 
 - Click `Create credentials` and select `OAuth Client IDs`.
 - Once clicked it will display the `OAuth Client IDs` setup screen. 
-- From the dropdown list of the `Application type` and select `**Android**`.
+- From the dropdown list of the `Application type` and select **`Android`**.
 - Keep the default `Name`.
 - Provide the `Package name` from `App.json` file.
 - In-order to provide `SHA-1 certificate fingerprint` it will have to be generated from the android app. Underneath the textfield there will be a command section which will allow to copy the _**command**_ which will be run in the _**vs code**_ terminal of the project which will produce the `SHA-1 certificate fingerprint`.
 - Stop the project if its running in the _**vs code**_. Once you have copied the **_command_** paste it in the _**vs code**_ terminal of the android project. 
-- Modify the command in order to setup the path to **_debug.keystore_**. In this case the edited/modified _`command`_ looks like this `keytool -keystore ./android/app/debug.keystore` -list -v. 
+- Modify the command in order to setup the path to **_debug.keystore_**. In this case the edited/modified _`command`_ looks like this `keytool -keystore ./android/app/debug.keystore -list -v`. 
 - Next it would prompt for a password which is `android`. Its official documentation can also be referred to for the password as it may change overtime. Here is the link to the official documentation `https://developers.google.com/android/guides/client-auth`.
 - Once you have modified the command and have pressed enter it would generate the `SHA-1 certificate fingerprint`. Copy it and paste it in the  `SHA-1 certificate fingerprint` textfield and press `Create`.
 - Once the **`clientID`** is generated go to the _**vs code**_ and look for `strings.xml` file and paste this `<string name = "server_client_id">Enter clientID here</string>`. Make sure to enter the **`clientID`** between the string tag.
