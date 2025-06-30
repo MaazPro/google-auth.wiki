@@ -1,0 +1,20 @@
+- Go to `https://console.cloud.google.com/`.
+- Click `New project`.
+- Provide the _**Project name**_ in this case `google-auth-test`
+- Click `Create`.
+- Once you are redirected to the homepage select the project that you just created.
+- Click `APIs & Services`.
+- Click `OAuth consent screen`.
+- Go the `Audience` screen and select _**External**_ `User type`.
+- Go to `Branding` page.
+- Provide `App name` in this case `**Expo Google Auth Test**`.
+- Provide `User support email`
+- Provide `Developer contact information` in this case it is the same email as `User support email` and the same email is granted access to in the Audience section which will be covered later in the steps sequence. 
+- Click `Save` or `Save and Continue` which ever option is available.
+- In the `Search bar` type _**Credentials**_ and select the one with the `APIs & Services`. 
+- Click `Create credentials` and select `OAuth Client IDs`.
+- Once clicked it will display the `OAuth Client IDs` setup screen. 
+- From the dropdown list of the `Application type` and select `**Android**`.
+- Keep the default `Name`.
+- Provide the `Package name` from `App.json` file.
+- In-order to provide `SHA-1 certificate fingerprint` it will have to be generated from the android app. Underneath the textfield there will be a command section which will allow to copy the _**command**_ which will be run in the _**vs code**_ terminal of the project which will produce the `SHA-1 certificate fingerprint`.
